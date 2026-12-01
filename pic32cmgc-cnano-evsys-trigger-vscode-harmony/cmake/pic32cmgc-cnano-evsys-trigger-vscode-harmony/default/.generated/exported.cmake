@@ -1,0 +1,13 @@
+set(DEPENDENT_MP_BIN2HEXpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o "c:/Program Files/Microchip/xc32/v6.00/bin/xc32-bin2hex.exe")
+set(DEPENDENT_DEPENDENT_TARGET_ELFpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o ${CMAKE_CURRENT_LIST_DIR}/../../../../out/pic32cmgc-cnano-evsys-trigger-vscode-harmony/default.elf)
+set(DEPENDENT_TARGET_DIRpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o ${CMAKE_CURRENT_LIST_DIR}/../../../../out/pic32cmgc-cnano-evsys-trigger-vscode-harmony)
+set(DEPENDENT_BYPRODUCTSpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o ${DEPENDENT_TARGET_DIRpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o}/${sourceFileNamepic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o}.c)
+add_custom_command(
+    OUTPUT ${DEPENDENT_TARGET_DIRpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o}/${sourceFileNamepic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o}.c
+    COMMAND ${DEPENDENT_MP_BIN2HEXpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o} --image ${DEPENDENT_DEPENDENT_TARGET_ELFpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o} --image-generated-c ${sourceFileNamepic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o}.c --image-generated-h ${sourceFileNamepic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o}.h --image-copy-mode ${modepic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o} --image-offset ${addresspic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o} 
+    WORKING_DIRECTORY ${DEPENDENT_TARGET_DIRpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o}
+    DEPENDS ${DEPENDENT_DEPENDENT_TARGET_ELFpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o})
+add_custom_target(
+    dependent_produced_source_artifactpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o 
+    DEPENDS ${DEPENDENT_TARGET_DIRpic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o}/${sourceFileNamepic32cmgc_cnano_evsys_trigger_vscode_harmony_default_J9Zmnl3o}.c
+    )
